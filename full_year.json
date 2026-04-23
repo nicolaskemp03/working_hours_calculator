@@ -1,0 +1,19 @@
+{
+  "type": "year",
+  "year": 2026,
+  "total_working_hours": 2008,
+  "monthly_breakdown_hours": {
+    "January": 168,
+    "February": 160,
+    "March": 176,
+    "April": 168,
+    "May": 152,
+    "June": 168,
+    "July": 176,
+    "August": 168,
+    "September": 168,
+    "October": 168,
+    "November": 168,
+    "December": 168
+  }
+}

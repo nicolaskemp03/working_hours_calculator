@@ -1,0 +1,6 @@
+{
+  "type": "range",
+  "initial_date": "2026-03-01",
+  "final_date": "2026-03-31",
+  "working_hours": 176
+}
